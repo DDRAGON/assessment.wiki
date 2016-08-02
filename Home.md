@@ -35,3 +35,10 @@ Chrome でしか動作しません。
 <li>ああ</li>
 <li>いい</li>
 </ol>
+
+
+```
+function square(n){
+  return n * n;
+}
+```
